@@ -1,3 +1,4 @@
 requests
 names
 gunicorn
+bs4
